@@ -1,6 +1,6 @@
 # Fofoquers
 
-Projeto independente de interface web, construído com React + Vite.
+Página inicial independente do Fofoquers, feita com React + Vite.
 
 ## Rodar localmente
 
@@ -9,10 +9,6 @@ npm install
 npm run dev
 ```
 
-## Gerar build
+## Publicar na Vercel
 
-```bash
-npm run build
-```
-
-O resultado de produção fica na pasta `dist/`.
+Importe este repositório na Vercel. Framework: Vite. Build command: `npm run build`. Output directory: `dist`.
